@@ -5,6 +5,8 @@ Project Ideas:
 
 MAL Kanban Board: Drag and drop series from Plan to watch / watching / dropped /etc
 
+(Android/iOS Version of MAL Kanban Board): Same thing as above but android where interface is nicer.
+
 MAL Fantasy League: Separate site where you can pick series weekly and win points depending on how the score changes.
 
 // Machine Learning Ideas:
