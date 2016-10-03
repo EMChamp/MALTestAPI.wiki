@@ -1,1 +1,1 @@
-Welcome to the MALTestAPI wiki!
+Here will be information regarding the different projects planned related to MAL API.
