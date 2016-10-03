@@ -1,3 +1,9 @@
+
+1 MAL Kanban Board
+2 MAL Fantasy League
+3 Anime Recommendation Engine
+4 Image Recommendation Engine
+
 Project Ideas:
 
 MAL Kanban Board: Drag and drop series from Plan to watch / watching / dropped /etc
